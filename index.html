@@ -4,10 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSUN Map Quiz</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;700&display=swap"
+    />
     <link rel="stylesheet" href="style.css" />
     <script src="script.js" defer></script>
     <script>
-      // <!-- from google: -->
+      // google maps loader
       ((g) => {
         var h,
           a,
@@ -46,18 +50,21 @@
     </script>
   </head>
   <body>
-    <header class="masthead">
-      <h1>🗺️ CSUN Map Quiz</h1>
-    </header>
     <main>
-      <p id="prompt">Find the location on the map.</p>
-      <p id="timer">Time: 0s</p>
+      <header>
+        <p id="timer">Time: 0s</p>
+        <h1><span>CSUN</span> Map Quiz</h1>
+      </header>
+      <p id="progress">Loading map...</p>
+      <p id="prompt"></p>
+      <p id="feedback" aria-live="polite">
+        Double-click the building on the map.
+      </p>
       <div id="map" aria-label="CSUN campus map">
         <gmp-map center="34.2406,-118.5293240" zoom="17" map-id="DEMO_MAP_ID">
         </gmp-map>
       </div>
-      <ul id="history"></ul>
-      <p id="feedback" aria-live="polite"></p>
+      <ol id="history"></ol>
     </main>
   </body>
 </html>
